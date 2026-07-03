@@ -1,0 +1,9 @@
+/node_modules
+/vendor
+.env
+.env.local
+.DS_Store
+dist
+build
+*.sqlite
+*.sqlite-journal
